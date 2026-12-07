@@ -29,16 +29,16 @@ input,textarea{background:var(--bg);border:1px solid var(--ln);border-radius:13p
 .balbtn{background:linear-gradient(135deg,#fbbf2428,#f59e0b12);border:1px solid #fbbf2433;padding:6px 12px;border-radius:20px;font-weight:700;gap:6px}.sr{padding:8px 12px 4px}
 .chips{display:flex;gap:6px;padding:6px 12px 10px;overflow:auto;border-bottom:1px solid var(--ln);scrollbar-width:none}.chips button{background:none;color:var(--mu);padding:7px 14px;border-radius:20px;white-space:nowrap;font-weight:500}.chips .a{background:var(--ac);color:var(--acx);font-weight:600}
 .list{overflow:auto;flex:1;padding:4px 0}.row{display:flex;gap:12px;padding:9px 12px;align-items:center;cursor:pointer;border-radius:14px;margin:2px 6px}.row:hover{background:var(--hv)}.row.a{background:var(--ac);color:var(--acx)}.row.a .mu{color:inherit;opacity:.8}
-.av{position:relative;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-weight:700;flex:none;color:#fff;font-size:19px;box-shadow:inset 0 -6px 12px #0003,inset 0 3px 6px #ffffff33}.av.s{width:42px;height:42px;font-size:16px}.av.l{width:92px;height:92px;font-size:36px}
+.av{position:relative;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-weight:700;flex:none;color:#fff;font-size:19px;box-shadow:inset 0 -6px 12px #0003,inset 0 3px 6px #ffffff33}.av.m{width:64px;height:64px;font-size:24px}.av.s{width:42px;height:42px;font-size:16px}.av.l{width:92px;height:92px;font-size:36px}
 .g0{background:linear-gradient(135deg,#22d3ee,#3b82f6)}.g1{background:linear-gradient(135deg,#a78bfa,#ec4899)}.g2{background:linear-gradient(135deg,#34d399,#0ea5e9)}.g3{background:linear-gradient(135deg,#fb923c,#f43f5e)}.g4{background:linear-gradient(135deg,#818cf8,#22d3ee)}.g5{background:linear-gradient(135deg,#fbbf24,#f97316)}
 .av .dot{position:absolute;right:0;bottom:0;width:13px;height:13px;border-radius:50%;background:#22c55e;border:2.5px solid var(--card);animation:onl 2.4s infinite}.av.l .dot{width:18px;height:18px;right:4px;bottom:4px}@keyframes onl{0%{box-shadow:0 0 0 0 #22c55e88}70%,100%{box-shadow:0 0 0 7px #22c55e00}}
 .badge{background:var(--ac);color:var(--acx);border-radius:12px;min-width:21px;height:21px;padding:0 6px;font-size:12px;display:grid;place-items:center;font-weight:700}.row.a .badge{background:var(--acx);color:var(--ac)}
 .msgs{flex:1;overflow:auto;padding:14px 16px;display:flex;flex-direction:column;gap:3px;background:var(--wpg)}
 [data-wp=pattern] .msgs{background:radial-gradient(var(--dot) 2px,transparent 3px) 0 0/46px 46px,radial-gradient(var(--dot) 1.5px,transparent 2.5px) 23px 23px/46px 46px,var(--wpg)}[data-wp=plain] .msgs{background:var(--bg)}
-.m{position:relative;max-width:min(78%,520px);padding:8px 12px 6px;border-radius:17px;line-height:1.38;box-shadow:0 1px 2px #0003,0 5px 16px #0002;word-wrap:break-word;white-space:pre-wrap}
+.m{position:relative;max-width:min(78%,520px);height:auto;min-height:0;padding:8px 12px;border-radius:17px;line-height:1.38;box-shadow:0 1px 2px #0003,0 5px 16px #0002;word-wrap:break-word;white-space:pre-wrap}
 .m.in{align-self:flex-start;background:var(--in)}.m.out{align-self:flex-end;background:var(--outbg);color:var(--outtx)}.m.t{margin-bottom:6px}.m.in.t{border-bottom-left-radius:5px}.m.out.t{border-bottom-right-radius:5px}
 .m.t::after{content:"";position:absolute;bottom:0;width:10px;height:13px}.m.in.t::after{left:-7px;background:var(--in);clip-path:path('M10 0v13H0c5-1 9-6 10-13z')}.m.out.t::after{right:-7px;background:var(--outt);clip-path:path('M0 0v13h10c-5-1-9-6-10-13z')}
-.tm{float:right;margin:6px 0 0 10px;font-size:11px;opacity:.65}.who{color:var(--ac);font-size:13px;font-weight:600}
+.tm{float:right;margin:2px 0 0 8px;font-size:11px;opacity:.65;line-height:1.2;height:auto;min-height:0}.who{color:var(--ac);font-size:13px;font-weight:600}
 .pop{animation:pop .24s cubic-bezier(.22,1,.36,1) both;will-change:transform,opacity}@keyframes pop{from{opacity:0;transform:translate3d(0,12px,0) scale(.97)}}
 .gi{display:inline-block;animation:fl 2.8s ease-in-out infinite;filter:drop-shadow(0 6px 9px #0005)}.gi.still{animation:none}@keyframes fl{50%{transform:translateY(-6px) rotate(3deg)}}.gi svg{display:block;overflow:visible}
 .gcard{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 22px 10px;min-width:150px;border-radius:16px;background:linear-gradient(160deg,#ffffff1f,#ffffff08)}.gcard.rare{box-shadow:0 0 0 1px #f0abfc88,0 0 26px #a855f755}.gbig{display:grid;place-items:center;padding:10px 0}
@@ -78,7 +78,7 @@ input,textarea{background:var(--bg);border:1px solid var(--ln);border-radius:13p
 .av img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}.newsav{background:linear-gradient(135deg,#0b1a3a,#3b1d7a)}.supav{background:linear-gradient(135deg,#0ea5e9,#6366f1)}.ver{display:inline-block;vertical-align:-3px;margin-left:5px;flex:none}
 .avedit{position:relative;display:block;width:92px;height:92px;margin:28px auto 16px;cursor:pointer;overflow:visible!important}.avedit .av{margin:0}.cam{position:absolute;right:-4px;bottom:-4px;width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--acx);display:grid;place-items:center;border:3px solid var(--card);box-shadow:0 4px 12px #0005}
 .avb{width:auto;height:auto;padding:0;border-radius:50%}.avb .av{width:38px;height:38px;font-size:15px}
-.rx{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.rx button{padding:5px 11px;border-radius:15px;background:#0003;color:inherit;gap:5px;font-size:13px}.rx button.on{background:var(--ac);color:var(--acx)}.rx svg{width:15px;height:15px}
+.rx{display:flex;gap:4px;margin-top:4px;flex-wrap:wrap;min-height:0}.rx button{padding:2px 8px;border-radius:12px;background:#0003;color:inherit;gap:4px;font-size:12px;line-height:1.2;min-height:0}.rx button.on{background:var(--ac);color:var(--acx)}.rx svg{width:15px;height:15px}
 .m.post{max-width:min(92%,560px)}.mrow{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--ln)}.lst{display:grid;gap:8px;margin:6px 0 4px}.lst .wide{width:100%;justify-content:flex-start;background:var(--bg)}.danger{color:#f87171}
 .msgs{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .rw{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 16px;cursor:pointer}.rw:hover{background:var(--hv)}.rw .ic{display:inline-block;vertical-align:-3px;margin-right:6px}
@@ -277,7 +277,7 @@ button:active, .tile:active, .tc:active, .di:active { transform: scale(0.97); }
 .ch-row.voice .ch-icon{color:#22c55e}
 .voice-members{display:flex;flex-wrap:wrap;gap:4px;padding:4px 12px 8px 34px}
 .voice-members .av{width:28px;height:28px;font-size:12px}
-.thread-btn{font-size:12px;color:var(--mu);padding:2px 8px;margin-top:4px;background:none}
+.thread-btn{font-size:11px;color:var(--mu);padding:0 4px;margin:0 0 0 4px;background:none;display:inline;line-height:1;vertical-align:middle;height:auto;min-height:0}
 .thread-btn:hover{color:var(--ac)}
 
 
@@ -456,6 +456,34 @@ button:active, .tile:active, .tc:active, .di:active { transform: scale(0.97); }
 .pet-pick button svg{width:44px;height:36px;overflow:visible}
 .pet-pick button.a{outline:2px solid var(--ac)}
 @keyframes petBob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-2px)}}
+
+.gift-shop{text-align:center}
+.gift-orbit{position:relative;width:110px;height:110px;margin:8px auto 4px}
+.gift-orbit .av{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:64px;height:64px;font-size:24px}
+.gift-orbit .ring{position:absolute;inset:0;border-radius:50%;animation:orbitSpin 14s linear infinite}
+.gift-orbit .ring i{position:absolute;left:50%;top:0;width:18px;height:18px;margin-left:-9px;font-style:normal;font-size:14px;filter:drop-shadow(0 0 4px #fbbf24aa)}
+.gift-orbit .ring i:nth-child(1){transform:rotate(0deg) translateY(-48px) rotate(0deg)}
+.gift-orbit .ring i:nth-child(2){transform:rotate(45deg) translateY(-48px) rotate(-45deg)}
+.gift-orbit .ring i:nth-child(3){transform:rotate(90deg) translateY(-48px) rotate(-90deg)}
+.gift-orbit .ring i:nth-child(4){transform:rotate(135deg) translateY(-48px) rotate(-135deg)}
+.gift-orbit .ring i:nth-child(5){transform:rotate(180deg) translateY(-48px) rotate(-180deg)}
+.gift-orbit .ring i:nth-child(6){transform:rotate(225deg) translateY(-48px) rotate(-225deg)}
+.gift-orbit .ring i:nth-child(7){transform:rotate(270deg) translateY(-48px) rotate(-270deg)}
+.gift-orbit .ring i:nth-child(8){transform:rotate(315deg) translateY(-48px) rotate(-315deg)}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+.gift-tabs{display:flex;gap:6px;justify-content:center;margin:10px 0 8px}
+.gift-tabs button{flex:1;max-width:140px}
+.ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-height:52vh;overflow:auto;padding:4px 2px;text-align:left}
+.gcell{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:10px 6px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .15s}
+.gcell:active{transform:scale(.97)}
+.gcell .gvis{width:56px;height:56px;display:grid;place-items:center}
+.gcell .gprice{font-size:12px;padding:3px 9px;border-radius:999px;background:rgba(0,0,0,.35);display:inline-flex;align-items:center;gap:3px}
+.ccell{position:relative;border-radius:18px;padding:14px 8px 10px;overflow:hidden;cursor:pointer;min-height:140px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;border:1px solid rgba(255,255,255,.12)}
+.ccell .ribbon{position:absolute;top:12px;right:-22px;transform:rotate(45deg);background:rgba(0,0,0,.55);color:#fff;font-size:11px;font-weight:700;padding:3px 28px;letter-spacing:.02em}
+.ccell .cname{font-size:12px;font-weight:600;margin-bottom:6px;text-shadow:0 1px 4px #0008}
+.ccell .gvis{width:64px;height:64px;margin:8px 0}
+.um-filters{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 8px}
+.um-filters input,.um-filters select{flex:1;min-width:90px;font-size:13px}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#c026d3"/></linearGradient>
@@ -634,6 +662,23 @@ const GIFTS=[
 {k:"omega",n:"Омега",p:5000,e:"Ω"},
 {k:"alpha",n:"Альфа",p:5000,e:"Α"}
 ];
+
+let GIFT_TARGET=null;
+const COLLECTIBLES=[
+  {k:"kissed_frog",n:"Kissed Frog",p:500,bg:"linear-gradient(160deg,#064e3b,#10b981 60%,#a7f3d0)",e:"🐸"},
+  {k:"bday_candle",n:"B-Day Candle",p:400,bg:"linear-gradient(160deg,#7c2d12,#f59e0b 55%,#fde68a)",e:"🎂"},
+  {k:"durov_cap",n:"Durov's Cap",p:2500,bg:"linear-gradient(160deg,#1e3a8a,#3b82f6 55%,#93c5fd)",e:"🧢"},
+  {k:"plush_pepe",n:"Plush Pepe",p:800,bg:"linear-gradient(160deg,#14532d,#22c55e 55%,#bbf7d0)",e:"🧸"},
+  {k:"snoop_dogg",n:"Snoop Dogg",p:1500,bg:"linear-gradient(160deg,#3b0764,#a855f7 55%,#e9d5ff)",e:"🕶️"},
+  {k:"spark_crystal",n:"Spark Crystal",p:1200,bg:"linear-gradient(160deg,#0c4a6e,#22d3ee 55%,#a5f3fc)",e:"💎"},
+  {k:"cyber_cat",n:"Cyber Cat",p:900,bg:"linear-gradient(160deg,#4c1d95,#ec4899 55%,#f9a8d4)",e:"🐱"},
+  {k:"golden_crown",n:"Golden Crown",p:2000,bg:"linear-gradient(160deg,#713f12,#eab308 55%,#fef08a)",e:"👑"},
+  {k:"astral_planet",n:"Astral Planet",p:1800,bg:"linear-gradient(160deg,#1e1b4b,#6366f1 55%,#c4b5fd)",e:"🪐"},
+  {k:"neon_dragon",n:"Neon Dragon",p:2200,bg:"linear-gradient(160deg,#881337,#f43f5e 55%,#fda4af)",e:"🐉"},
+  {k:"ice_phoenix",n:"Ice Phoenix",p:1600,bg:"linear-gradient(160deg,#0e7490,#67e8f9 55%,#ecfeff)",e:"❄️"},
+  {k:"lunar_heart",n:"Lunar Heart",p:700,bg:"linear-gradient(160deg,#831843,#f472b6 55%,#fbcfe8)",e:"💜"}
+];
+
 // attach styles to every gift
 GIFTS.forEach(g=>{g.st=STYLES.map(s=>s.slice());g.t=0;g.dev="Spark Studio"});
 const LEG=[]; // no separate legendary list
@@ -1662,6 +1707,226 @@ function accountsMenu(){
 }
 
 /* Nitro shop */
+
+/* ===== Username Market / Auction ===== */
+async function openUsernameMarket(){
+  modal(`<h3 class="mt">💎 Маркет юзов</h3><div class="mu" style="margin-bottom:10px">Аукцион и витрина @username за звёзды</div>
+    <div id="umList" class="mu">Загрузка…</div>
+    <button class="cta" style="width:100%;margin-top:12px" onclick="openListUsername()">Выставить @username</button>
+    <button style="width:100%;margin-top:8px" onclick="modal()">Закрыть</button>`);
+  await loadUsernameMarket();
+}
+async function loadUsernameMarket(){
+  const box=$("#umList");if(!box)return;
+  try{
+    let q=sb.from("username_market").select("*").eq("status","active").order("ends_at",{ascending:true}).limit(40);
+    const{data,error}=await q;
+    if(error)throw error;
+    const lots=data||[];
+    if(!lots.length){box.innerHTML='<div class="mu">Пока нет активных лотов</div>';return}
+    await prof(lots.map(x=>x.seller_id).concat(lots.map(x=>x.current_bidder_id)).filter(Boolean));
+    box.innerHTML=lots.map(o=>{
+      const bid=o.current_bid||o.start_price||0;
+      const left=o.ends_at?Math.max(0,new Date(o.ends_at)-Date.now()):0;
+      const tleft=left?Math.ceil(left/3600000)+"ч":"—";
+      return `<div class="hx" style="flex-wrap:wrap">
+        <span><b>@${esc(o.username)}</b>
+          <div class="mu">${STAR(12)} ${bid}${o.buy_now_price?" · выкуп "+o.buy_now_price:""} · ⏱ ${tleft}
+          <br>от ${esc(nm(PROF[o.seller_id])||"продавец")}${o.current_bidder_id?" · ставка "+esc(nm(PROF[o.current_bidder_id])||""):""}</div>
+        </span>
+        <span style="display:flex;gap:6px;flex-wrap:wrap">
+          <button class="p sm" onclick="bidUsername('${o.id}')">Ставка</button>
+          ${o.buy_now_price?`<button class="cta sm" onclick="buyNowUsername('${o.id}')">Купить</button>`:""}
+        </span>
+      </div>`;
+    }).join("");
+  }catch(e){
+    box.innerHTML='<div class="mu">Не удалось загрузить маркет: '+esc(em(e))+'<br>Выполните SQL для таблицы username_market</div>';
+  }
+}
+function openListUsername(){
+  modal(`<h3 class="mt">Выставить @username</h3>
+    <div class="f"><input id="um_un" placeholder="@username (от 4 символов)"></div>
+    <div class="f"><input id="um_start" type="number" min="1" placeholder="Стартовая цена ★"></div>
+    <div class="f"><input id="um_buy" type="number" min="1" placeholder="Купить сейчас ★ (необяз.)"></div>
+    <div class="f"><select id="um_dur">
+      <option value="24">24 часа</option>
+      <option value="72" selected>3 дня</option>
+      <option value="168">7 дней</option>
+    </select></div>
+    <button type="button" id="um_submit_btn" class="cta" style="width:100%;position:relative;z-index:20" onclick="event.preventDefault();listUsernameLot()">Выставить</button>
+    <button style="width:100%;margin-top:8px" onclick="openUsernameMarket()">Назад</button>`);
+}
+async function listUsernameLot(){
+  try{toast("Публикация лота...")}catch(e){}
+  try{
+    if(!ME||!ME.id){toast("Нужна авторизация",1);return}
+    const raw=((document.getElementById("um_un")||{}).value||"");
+    const cleanUser=String(raw||"").replace(/^@+/,"").trim().toLowerCase();
+    const startBid=Number((document.getElementById("um_start")||{}).value);
+    const buyoutRaw=(document.getElementById("um_buy")||{}).value;
+    const buyout=buyoutRaw===""||buyoutRaw==null?null:Number(buyoutRaw);
+    const hours=Number((document.getElementById("um_dur")||{}).value)||72;
+
+    if(!cleanUser||cleanUser.length<3||!/^[a-z0-9_]{3,20}$/.test(cleanUser)){
+      toast("Юзернейм: от 3 символов (a-z, 0-9, _)",1);return;
+    }
+    if(!(startBid>0)||!isFinite(startBid)){
+      toast("Укажите стартовую ставку больше 0",1);return;
+    }
+    if(buyout!=null&&(!(buyout>0)||!isFinite(buyout))){
+      toast("Блиц-цена должна быть больше 0",1);return;
+    }
+
+    const isOwnerAdmin=!!(isAdmin||ME.is_admin||ME.badge_type==="owner");
+    const extras=(typeof getExtraUns==="function"?getExtraUns(ME):[]).map(String).map(x=>x.toLowerCase());
+    const owned=String(ME.username||"").toLowerCase()===cleanUser||extras.includes(cleanUser);
+
+    if(!isOwnerAdmin&&!owned){
+      try{
+        const{data:taken}=await sb.from("profiles").select("id,username").eq("username",cleanUser).limit(1);
+        if(taken&&taken.length&&taken[0].id!==ME.id){
+          toast("@"+cleanUser+" уже занят",1);return;
+        }
+      }catch(e){console.warn(e)}
+    }
+
+    if(owned&&String(ME.username||"").toLowerCase()===cleanUser&&extras.length===0&&!isOwnerAdmin){
+      toast("Нельзя продать единственный основной @username без доп. юза",1);return;
+    }
+
+    const ends_at=new Date(Date.now()+hours*3600*1000).toISOString();
+    const row={
+      username:cleanUser,
+      seller_id:ME.id,
+      start_price:Math.floor(startBid),
+      current_bid:Math.floor(startBid),
+      buy_now_price:(buyout!=null?Math.floor(buyout):null),
+      buyout_price:(buyout!=null?Math.floor(buyout):null),
+      ends_at,
+      status:"active"
+    };
+
+    const{data,error}=await sb.from("username_market").insert(row).select().maybeSingle();
+    if(error){
+      // retry without buyout_price if column missing
+      if(String(error.message||"").toLowerCase().includes("buyout")){
+        delete row.buyout_price;
+        const r2=await sb.from("username_market").insert(row).select().maybeSingle();
+        if(r2.error){
+          const msg=r2.error.message||"Ошибка username_market";
+          toast(msg,1);try{alert(msg)}catch(x){}
+          return;
+        }
+      }else{
+        const msg=error.message||error.error_description||error.details||"Ошибка username_market";
+        toast(msg,1);try{alert(msg)}catch(x){}
+        return;
+      }
+    }
+    toast("Юзернейм @"+cleanUser+" выставлен на аукцион!");
+    try{await openUsernameMarket()}catch(e){try{openUsernameMarket()}catch(x){}}
+  }catch(e){
+    const msg=(e&&(e.message||e.error_description))||(typeof em==="function"?em(e):String(e));
+    toast(msg,1);try{alert(msg)}catch(x){}
+    console.warn("listUsernameLot",e);
+  }
+}
+window.listUsernameLot=listUsernameLot;
+
+async function bidUsername(id){
+  if(!ME)return;
+  const n=prompt("Ваша ставка в звёздах ★");
+  if(n==null)return;
+  const bid=+$n;
+  if(!(bid>0))return toast("Некорректная ставка",1);
+  try{
+    const{data:lot,error}=await sb.from("username_market").select("*").eq("id",id).eq("status","active").maybeSingle();
+    if(error)throw error;
+    if(!lot)return toast("Лот не найден",1);
+    if(lot.seller_id===ME.id)return toast("Нельзя ставить на свой лот",1);
+    const min=(lot.current_bid||lot.start_price||0)+1;
+    if(bid<min)return toast("Минимум "+min+" ★",1);
+    if((ME.stars||0)<bid)return toast("Недостаточно звёзд",1);
+    // refund previous bidder
+    if(lot.current_bidder_id&&lot.current_bid){
+      const{data:prev}=await sb.from("profiles").select("stars").eq("id",lot.current_bidder_id).maybeSingle();
+      if(prev)await sb.from("profiles").update({stars:(prev.stars||0)+lot.current_bid}).eq("id",lot.current_bidder_id);
+    }
+    // charge me
+    const old=ME.stars||0;
+    const{data:me2,error:e2}=await sb.from("profiles").update({stars:old-bid}).eq("id",ME.id).eq("stars",old).select().maybeSingle();
+    if(e2)throw e2;
+    if(!me2)throw{message:"Баланс изменился"};
+    ME=me2;PROF[ME.id]=ME;
+    const{error:e3}=await sb.from("username_market").update({current_bid:bid,current_bidder_id:ME.id}).eq("id",id);
+    if(e3)throw e3;
+    toast("Ставка принята");rs();openUsernameMarket();
+  }catch(e){toast(em(e),1)}
+}
+async function buyNowUsername(id){
+  if(!ME)return;
+  try{
+    const{data:lot,error}=await sb.from("username_market").select("*").eq("id",id).eq("status","active").maybeSingle();
+    if(error)throw error;
+    if(!lot||!lot.buy_now_price)return toast("Выкуп недоступен",1);
+    if(lot.seller_id===ME.id)return toast("Это ваш лот",1);
+    const price=lot.buy_now_price;
+    if((ME.stars||0)<price)return toast("Недостаточно звёзд",1);
+    if(!confirm("Купить @"+lot.username+" за "+price+" ★?"))return;
+    // refund previous bidder
+    if(lot.current_bidder_id&&lot.current_bid){
+      const{data:prev}=await sb.from("profiles").select("stars").eq("id",lot.current_bidder_id).maybeSingle();
+      if(prev)await sb.from("profiles").update({stars:(prev.stars||0)+lot.current_bid}).eq("id",lot.current_bidder_id);
+    }
+    const old=ME.stars||0;
+    const{data:me2,error:e2}=await sb.from("profiles").update({stars:old-price}).eq("id",ME.id).eq("stars",old).select().maybeSingle();
+    if(e2)throw e2;
+    if(!me2)throw{message:"Баланс изменился"};
+    ME=me2;
+    // pay seller
+    const{data:sel}=await sb.from("profiles").select("stars").eq("id",lot.seller_id).maybeSingle();
+    if(sel)await sb.from("profiles").update({stars:(sel.stars||0)+price}).eq("id",lot.seller_id);
+    // transfer username
+    await transferMarketUsername(lot.seller_id,ME.id,lot.username);
+    await sb.from("username_market").update({status:"sold",current_bid:price,current_bidder_id:ME.id}).eq("id",id);
+    toast("@"+lot.username+" теперь ваш!");
+    rs();openUsernameMarket();
+  }catch(e){toast(em(e),1)}
+}
+async function transferMarketUsername(fromId,toId,un){
+  un=String(un).toLowerCase();
+  // remove from seller
+  if(fromId){
+    const{data:seller}=await sb.from("profiles").select("*").eq("id",fromId).maybeSingle();
+    if(seller){
+      let extras=getExtraUns(seller).filter(x=>x!==un);
+      const s=Object.assign({},seller.settings||{});s.extra_usernames=extras;
+      const patch={extra_usernames:extras,settings:s};
+      if(String(seller.username||"").toLowerCase()===un){
+        // keep a placeholder username
+        patch.username=(extras[0]||("user_"+String(fromId).replace(/-/g,"").slice(0,10)));
+        if(extras[0])extras=extras.slice(1);
+        patch.extra_usernames=extras;s.extra_usernames=extras;patch.settings=s;
+      }
+      await sb.from("profiles").update(patch).eq("id",fromId);
+    }
+  }
+  // add to buyer as extra (or primary if no username)
+  const{data:buyer}=await sb.from("profiles").select("*").eq("id",toId).maybeSingle();
+  if(!buyer)return;
+  let extras=getExtraUns(buyer);
+  if(!buyer.username){
+    await sb.from("profiles").update({username:un}).eq("id",toId);
+  }else if(String(buyer.username).toLowerCase()!==un&&!extras.includes(un)){
+    extras=extras.concat([un]).slice(0,2);
+    const s=Object.assign({},buyer.settings||{});s.extra_usernames=extras;
+    try{await sb.from("profiles").update({extra_usernames:extras,settings:s}).eq("id",toId)}
+    catch(e){await sb.from("profiles").update({settings:s}).eq("id",toId)}
+  }
+  if(toId===ME.id){const{data}=await sb.from("profiles").select("*").eq("id",ME.id).maybeSingle();if(data){ME=data;PROF[ME.id]=ME}}
+}
+
 function openNitro(){
   if(!ME)return;
   const t=nitroTier(ME);
@@ -2163,8 +2428,8 @@ async function poll(){if(!ME||!sb)return;tick++;try{
 function drawApp(){$("#root").innerHTML=`<div id="app"><div class="side"><div class="bar"><button class="ib" onclick="dr(1)">${I("menu",22)}</button><div class="brandrow">${LOGO(28)}<span class="brand">Spark</span></div><span class="grow"></span><button class="balbtn" id="bal" onclick="wallet()"></button><button class="ib avb" id="myav" onclick="profile('${ME.id}')"></button></div><div class="sr"><div class="fld">${I("search",18)}<input id="q" placeholder="Поиск: @username или имя" oninput="srch(this.value)" autocomplete="off"></div></div><div id="res"></div><div class="chips" id="chips"></div><div class="list" id="list"></div></div><div class="main" id="main"></div></div>`;
  let sx=0,sy=0;const mn=$("#main");mn.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});mn.addEventListener("touchend",e=>{const t=e.changedTouches[0];if(sx<44&&t.clientX-sx>70&&Math.abs(t.clientY-sy)<60)back()});rs();rc()}
 function items(){const L=[],P=[];
- if(TAB=="all"||TAB=="channel"){const n=NEWS();P.push({kind:"room",id:n.id,pin:1,sp:"news",r:n,name:"Spark News",sub:n.description||"Официальный канал обновлений"})}
- if(TAB=="all"||TAB=="dm"){const sub=isAdmin?"Обращения пользователей":"Официальный чат поддержки";P.push(isAdmin?{kind:"support",id:"support",pin:1,sp:"sup",name:"Поддержка Spark",sub}:{kind:"dm",id:SUP||"support-none",pin:1,sp:"sup",name:"Поддержка Spark",sub})}
+ if(TAB=="all"||TAB=="channel"){const n=NEWS();P.push({kind:"room",id:n.id,pin:1,sp:"news",r:n,name:"Spark News",sub:n.description||"Официальный канал обновлений",ts:Date.now()+2e12})}
+ if(TAB=="all"||TAB=="dm"){const sub=isAdmin?"Обращения пользователей":"Официальный чат поддержки";P.push(isAdmin?{kind:"support",id:"support",pin:1,sp:"sup",name:"Поддержка Spark",sub,ts:Date.now()+1e12}:{kind:"dm",id:SUP||"support-none",pin:1,sp:"sup",name:"Поддержка Spark",sub,ts:Date.now()+1e12})}
  Object.values(DM).filter(d=>d.id!=ME.id&&(isAdmin||d.id!=SUP)).forEach(d=>{if(TAB!="all"&&TAB!="dm")return;const l=d.msgs[d.msgs.length-1];if(l)L.push({kind:"dm",id:d.id,u:PROF[d.id],name:nm(PROF[d.id]),sub:(l.sender_id==ME.id?"Вы: ":"")+pv(l.body),ts:l.created_at})});
  ROOMS.filter(r=>!isNews(r)).forEach(r=>{if(TAB=="all"||TAB==r.type)L.push({kind:"room",id:r.id,r,name:r.title,sub:r.description||(r.type=="channel"?"Канал":"Группа"),ts:r.created_at||0})});
  
@@ -2181,8 +2446,14 @@ function items(){const L=[],P=[];
    if(FOLDER=="unread") all=all.filter(x=>(UN[x.kind+":"+x.id]||0)>0);
  }
  all.sort((a,b)=>{
-   const pa=isPin(a)?1:0,pb=isPin(b)?1:0;
-   if(pa!=pb)return pb-pa;
+   const rank=x=>{
+     if(x.sp==="news")return 100;
+     if(x.sp==="sup")return 90;
+     if(x.pin||isPin(x))return 50;
+     return 0;
+   };
+   const ra=rank(a),rb=rank(b);
+   if(ra!=rb)return rb-ra;
    return new Date(b.ts||0)-new Date(a.ts||0);
  });
  return all;
@@ -2192,7 +2463,7 @@ function rs(){if(!$("#list"))return;$("#bal").innerHTML=STAR(18)+`<b>${ME.stars?
  const stBar=storiesBar();
  $("#list").innerHTML=(FOLDER=="all"?stBar:"")+`<div class="row" onclick="openSaved()"><div class="av g4">${I("pin",22)}</div><div class="grow"><b>Избранное</b><div class="mu">Заметки и сохранённое</div></div></div>`+items().map(x=>{const k=x.kind+":"+x.id,a=CUR&&CUR.kind==x.kind&&CUR.id==x.id;let n=UN[k];if(x.kind=="support")n=Object.keys(UN).filter(z=>z.startsWith("dm:")).reduce((s,z)=>s+UN[z],0);
   const ava=x.sp=="news"?rav(x.r):x.sp=="sup"?`<div class="av supav">${I("headset",24)}</div>`:x.kind=="dm"?av(x.u):rav(x.r);
-  return`<div class="row ${a?"a":""}" onclick="open_('${x.kind}','${x.id}')" oncontextmenu="event.preventDefault();chatMenu('${x.kind}','${x.id}')">${ava}<div class="grow"><div style="display:flex;justify-content:space-between;gap:6px"><b class="ell">${esc(x.name)}${x.sp?VER(15):""}</b><span class="mu stl">${x.pin?I("pin",13):x.ts?time(x.ts):""}</span></div><div style="display:flex;gap:6px;justify-content:space-between"><div class="mu ell">${esc(x.sub)}</div>${n?`<span class="badge">${n}</span>`:""}</div></div></div>`}).join("")}
+  return`<div class="row ${a?"a":""}" onclick="open_('${x.kind}','${x.id}')" oncontextmenu="event.preventDefault();chatMenu('${x.kind}','${x.id}')">${ava}<div class="grow"><div style="display:flex;justify-content:space-between;gap:6px"><b class="ell">${esc(x.name)}${x.sp?VER(15):""}</b><span class="mu stl">${(x.pin||x.sp==="news"||x.sp==="sup"||(typeof PINNED!=="undefined"&&PINNED.includes(x.kind+":"+x.id)))?"📌":(x.ts?time(x.ts):"")}</span></div><div style="display:flex;gap:6px;justify-content:space-between"><div class="mu ell">${esc(x.sub)}</div>${n?`<span class="badge">${n}</span>`:""}</div></div></div>`}).join("")}
 let st=null;function srch(q){clearTimeout(st);q=q.trim().replace(/^@+/,"").replace(/[%,()]/g,"");const r=$("#res");if(!q){r.innerHTML="";return}
  st=setTimeout(async()=>{
   let data=[],error=null;
@@ -2247,10 +2518,8 @@ function react(id,k){const x=RXS[id]=RXS[id]||{c:{},my:[]},i=x.my.indexOf(k);if(
 function rm(){const ms=$("#ms");if(!ms||!CUR)return;const r=room(),ch=!!(r&&r.type=="channel"),L=CUR.kind=="dm"?(DM[CUR.id]?DM[CUR.id].msgs:[]):(RM[CUR.id]||[]),first=!ms._i,near=first||ms.scrollHeight-ms.scrollTop-ms.clientHeight<160,last=ms._n||0;
  ms.innerHTML=L.length?L.map((g,i)=>{const mine=!ch&&g.sender_id==ME.id,nx=L[i+1],t=!nx||nx.sender_id!=g.sender_id||ch,gk=String(g.body).startsWith(GP)&&gparse(g);
   return`<div class="m ${mine?"out":"in"} ${t?"t":""} ${ch?"post":""} ${i>=last?"pop":""}" data-mid="${g.id}" oncontextmenu="event.preventDefault();msgMenu('${g.id}')" ${first?`style="animation-delay:${Math.max(0,i-(L.length-10))*35}ms"`:""}>${CUR.kind=="room"&&!ch&&!mine?`<div class="who">${g.sender_name?esc(g.sender_name):nmBadge(PROF[g.sender_id])}</div>`:""}${String(g.body||"").startsWith("📊POLL")?pollHtml(g):gk?giftMsg(g,gk):isVoice(g)?voiceHtml(g):isCallMsg(g)?callHtml(g):parseImgBody(g.body)?imgHtml(g):String(g.body||"").startsWith("::stk::")?stkHtml(g):highlightMentions(kindFilter(String(g.body||"").replace(/^⏱\d+\|/,"")))}${ch?rxbar(g.id):""}
-<div class="rx" style="margin-top:2px">${(RXS[g.id]&&RXS[g.id].my||[]).map(e=>`<span style="font-size:14px">${e}</span>`).join("")}</div>
-${CUR.kind=="room"?`<button class="thread-btn" onclick="openThread('${g.id}')">${I("users",13)} Ветка</button>`:""}
-<button class="thread-btn" onclick="msgMenu('${g.id}')">•••</button>
-<span class="tm">${time(g.created_at)}${ticks(g)}${g.edited?" · изм.":""}</span></div>`}).join(""):`<div class="mu" style="margin:auto;text-align:center;padding:24px">${isSupChat()?"Опишите проблему — администратор ответит вам в этом чате":ch?"Постов пока нет":"Сообщений пока нет"}</div>`;
+${(RXS[g.id]&&RXS[g.id].my&&RXS[g.id].my.length)?`<div class="rx">${RXS[g.id].my.map(e=>`<span style="font-size:14px;line-height:1">${e}</span>`).join("")}</div>`:""}
+<span class="tm">${time(g.created_at)}${ticks(g)}${g.edited?" · изм.":""}${CUR.kind=="room"?` <button class="thread-btn" onclick="event.stopPropagation();openThread('${g.id}')" title="Ветка">${I("users",12)}</button>`:""} <button class="thread-btn" onclick="event.stopPropagation();msgMenu('${g.id}')" title="Действия">···</button></span></div>`}).join(""):`<div class="mu" style="margin:auto;text-align:center;padding:24px">${isSupChat()?"Опишите проблему — администратор ответит вам в этом чате":ch?"Постов пока нет":"Сообщений пока нет"}</div>`;
  ms._i=1;ms._n=L.length;if(near)ms.scrollTo({top:ms.scrollHeight,behavior:first?"auto":"smooth"});ensureVoice();ensureGifts()}
 async function sendDM(oid,body,audio){const row={sender_id:ME.id,receiver_id:oid,body};if(audio)row.audio_data=audio;const{data,error}=await sb.from("messages").insert(row).select(MCOLS).single();if(error)throw error;if(audio)data.audio_data=audio;addDM(data);return data}
 async function sendRoom(rid,body,audio){const r=ROOMS.find(x=>x.id==rid);if(!r)throw{message:"Канал ещё не создан администратором"};if(!canPostIn(r))throw{message:"В канале пишут только администраторы"};const row={room_id:rid,sender_id:ME.id,sender_name:nm(ME),body};if(audio)row.audio_data=audio;const{data,error}=await sb.from("room_messages").insert(row).select(RCOLS).single();if(error)throw error;if(audio)data.audio_data=audio;addRM(data);return data}
@@ -2307,6 +2576,7 @@ function dr(o){
       ["users","Создать группу","newRoom('group')"],
       ["megaphone","Создать канал","newRoom('channel')"],
       ["wallet","Кошелёк / Купить звезды","wallet()"],
+      ["sparkle","💎 Маркет юзов","openUsernameMarket()"],
       ["sliders","Настройки","settings()"],
       ["user","Статус активности","statusPicker()"]
     ].concat(isAdmin?[["shield","Админка","admin()"]]:[]);
@@ -2359,7 +2629,7 @@ async function leaveRoom(id){if(!confirm("Покинуть чат?"))return;cons
 async function delRoom(id){if(!confirm("Удалить безвозвратно?"))return;await sb.from("room_messages").delete().eq("room_id",id);await sb.from("room_members").delete().eq("room_id",id);const{error}=await sb.from("rooms").delete().eq("id",id);if(error)return toast("Не удалено: "+em(error),1);ROOMS=ROOMS.filter(r=>r.id!=id);delete RM[id];modal();if(CUR&&CUR.id==id)back();rs();toast("Удалено")}
 /* ---------- профиль собеседника, контакты ---------- */
 async function profile(id){if(id!=ME.id)return dmInfo(id);const{data:p}=await sb.from("profiles").select("*").eq("id",id).maybeSingle();if(p){ME=p;PROF[id]=p}const gl=await loadGiftsOf(id);
- const s=ME.settings||{};const ban=s.banner||"";const st=bizStatus();
+ const s=ME.settings||{};const ban=bannerOf(ME);const st=bizStatus();
  const badge=st?`<span class="biz-badge ${st}">${st=="open"?"Открыто":"Закрыто"}</span>`:"";
  const prem=isPremium()?`<span class="rp r2" style="margin-left:6px">Premium</span>`:"";
  modal(`<div class="pbanner" style="${ban?`background-image:url(${esc(ban)})`:""}">
@@ -2372,9 +2642,28 @@ ${ban?`<button class="editban" style="right:50px" title="Удалить банн
  <p style="white-space:pre-wrap;max-width:340px;margin:8px auto;line-height:1.45">${esc(ME.bio||"—")}</p>
  ${s.biz_address?`<div class="mu" style="margin-top:4px">${I("pin",14)} ${esc(s.biz_address)}</div>`:""}
  </div>
- <div class="acts"><span class="bal2" style="margin:0">${STAR(18)}<b>${ME.stars??0}</b></span><button class="cta sm" onclick="wallet()">${I("plus",16)}Купить звезды</button><button onclick="modal();settings()">${I("sliders",16)}Настройки</button></div>
+ <div class="acts"><span class="bal2" style="margin:0">${STAR(18)}<b>${ME.stars??0}</b></span><button class="cta sm" onclick="wallet()">${I("plus",16)}Купить звезды</button><button class="sm" onclick="modal();openUsernameMarket()">💎 Маркет юзов</button><button onclick="modal();settings()">${I("sliders",16)}Настройки</button></div>
  ${showcase(gl,true)}`)}
-function setBanner(inp){const f=inp.files[0];if(!f)return;shrinkSq(f,640,async u=>{const s=Object.assign({},ME.settings||{});s.banner=u;const{data,error}=await sb.from("profiles").update({settings:s}).eq("id",ME.id).select().single();if(error)return toast("Баннер не сохранён: "+em(error),1);ME=data;PROF[ME.id]=ME;toast("Баннер обновлён");profile(ME.id)});inp.value=""}
+function setBanner(inp){const f=inp.files[0];if(!f)return;shrinkSq(f,960,async u=>{
+  const s=Object.assign({},ME.settings||{});s.banner=u;
+  let data=null,error=null;
+  try{
+    const r=await sb.from("profiles").update({banner_url:u,settings:s}).eq("id",ME.id).select().single();
+    data=r.data;error=r.error;
+  }catch(e){error=e}
+  if(error){
+    const r2=await sb.from("profiles").update({settings:s}).eq("id",ME.id).select().single();
+    if(r2.error)return toast("Баннер не сохранён: "+em(r2.error),1);
+    data=r2.data;
+  }
+  if(data){ME=data;PROF[ME.id]=ME}
+  else{ME.settings=s;ME.banner_url=u;PROF[ME.id]=ME}
+  toast("Баннер обновлён");profile(ME.id);
+});inp.value=""}
+function bannerOf(u){
+  if(!u)return "";
+  return u.banner_url||(u.settings&&u.settings.banner)||"";
+}
 async function dmInfo(id){const{data:p}=await sb.from("profiles").select("*").eq("id",id).maybeSingle();if(p)PROF[id]=p;const u=PROF[id],gl=await loadGiftsOf(id),c=CT[id];
  const s=(u&&u.settings)||{};const isBiz=!!(s.business);const isPrem=!!(s.premium||s.business);
  const hours=s.biz_hours||{from:"09:00",to:"18:00",days:[1,2,3,4,5]};
@@ -2385,7 +2674,7 @@ async function dmInfo(id){const{data:p}=await sb.from("profiles").select("*").eq
  const badge=isBiz?`<span class="biz-badge ${open?"open":"closed"}">${open?"Открыто сейчас":"Закрыто"}</span>`:"";
  const premBadge=isPrem?`<span class="rp r2" style="margin-left:6px">${isBiz?"Бизнес-аккаунт":"Premium"}</span>`:"";
  const extraUns=getExtraUns(u).map(x=>`@${esc(x)}`).join(" · ");
- modal(`<div style="text-align:center">${avWithPet(u,"l")}
+ modal(`${bannerOf(u)?`<div class="pbanner" style="background-image:url(${esc(bannerOf(u))})"></div>`:`<div class="pbanner"></div>`}<div style="text-align:center">${avWithPet(u,"l")}
  <h3 style="margin:10px 0 0">${nmBadgeFull(u)}${premBadge}</h3>
  <div class="mu ${isOn(id)?"onl":""}">${u&&u.username?"@"+esc(u.username):""}${extraUns?" · "+extraUns:""} · ${isOn(id)?"в сети":"не в сети"}</div>
  ${badge?`<div style="margin-top:8px">${badge}</div>`:""}
@@ -2411,9 +2700,18 @@ async function clearHist(oid){if(!confirm("Очистить историю пе�
 async function removeBanner(){
   if(!confirm("Удалить баннер профиля?"))return;
   const s=Object.assign({},ME.settings||{});delete s.banner;
-  const{data,error}=await sb.from("profiles").update({settings:s}).eq("id",ME.id).select().single();
-  if(error)return toast("Не удалось: "+em(error),1);
-  ME=data;PROF[ME.id]=ME;toast("Баннер удалён");profile(ME.id);
+  let data=null,error=null;
+  try{
+    const r=await sb.from("profiles").update({banner_url:null,settings:s}).eq("id",ME.id).select().single();
+    data=r.data;error=r.error;
+  }catch(e){error=e}
+  if(error){
+    const r2=await sb.from("profiles").update({settings:s}).eq("id",ME.id).select().single();
+    if(r2.error)return toast("Не удалось: "+em(r2.error),1);
+    data=r2.data;
+  }
+  if(data){ME=data;PROF[ME.id]=ME}else{ME.settings=s;ME.banner_url=null}
+  toast("Баннер удалён");profile(ME.id);
 }
 async function removeAvatar(){
   if(!confirm("Удалить фото профиля?"))return;
@@ -2485,19 +2783,317 @@ async function saveProf(){const name=$("#sn").value.trim().replace(/\s+/g," "),u
  if(un!=String(ME.username||"").toLowerCase()){const{data:ex}=await sb.from("profiles").select("id").eq("username",un).neq("id",ME.id).maybeSingle();if(ex)return toast("Этот @username уже занят",1)}
  const{data,error}=await sb.from("profiles").update({full_name:name,username:un,bio}).eq("id",ME.id).select().single();if(error)return toast("Не сохранено: "+em(error),1);ME=data;PROF[ME.id]=ME;toast("Профиль сохранён");rs();settings()}
 /* ---------- подарки ---------- */
-function gifts(id,k="u"){
+function gifts(id,k="u",tab){
+  GIFT_TARGET={id,k};
   const ttl=k=="u"?nm(PROF[id]):(ROOMS.find(r=>r.id==id)||{}).title||"чат";
-  const sorted=GIFTS.slice().sort((a,b)=>a.p-b.p);
-  modal(`<h3 class="mt">${I("gift",22)}Подарок: ${esc(ttl)}</h3>
-  <div class="pr" style="margin-bottom:8px">Баланс: ${STAR(15)}<b style="color:var(--tx)">${ME.stars??0}</b></div>
-  <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;max-height:60vh;overflow:auto;padding:4px">
-  ${sorted.map(g=>`<div class="tile" onclick="gprev('${g.k}','${id}','${k}')" style="padding:10px 6px">
-    <div style="margin-bottom:4px">${giftSVG(g.k,40,0)}</div>
-    <b style="font-size:12px;line-height:1.2">${esc(g.n)}</b>
-    <div class="pr" style="margin-top:4px">${STAR(12)}${nitroOff(g.p)<g.p?`<s style="opacity:.55">${g.p}</s> ${nitroOff(g.p)}`:g.p}</div>
-  </div>`).join("")}
+  const t=tab||"all";
+  const orbitIcons=["🎁","⭐","🎄","💎","✨","🎀","🌟","❄️"];
+  modal(`<div class="gift-shop">
+    <div class="gift-orbit">
+      <div class="ring">${orbitIcons.map(e=>`<i>${e}</i>`).join("")}</div>
+      ${avWithPet(ME,"m")}
+    </div>
+    <h3 class="mt" style="margin:4px 0 2px">Купить подарок</h3>
+    <div class="mu" style="margin-bottom:4px">${id?("Для: "+esc(ttl)):"Выберите подарок для себя или друга"}</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <div class="gift-tabs" style="flex:1">
+        <button class="${t==="all"?"a":""}" onclick="gifts('${id||""}','${k}','all')">Все</button>
+        <button class="${t==="col"?"a":""}" onclick="gifts('${id||""}','${k}','col')">Коллекционные</button>
+      </div>
+      <div class="pr" style="white-space:nowrap">${STAR(14)}<b>${ME.stars??0}</b></div>
+    </div>
+    ${t==="col"?collectibleShopHtml(id,k):regularGiftShopHtml(id,k)}
   </div>`);
 }
+function regularGiftShopHtml(id,k){
+  const sorted=GIFTS.slice().sort((a,b)=>a.p-b.p);
+  return `<div class="ggrid">${sorted.map(g=>`<div class="gcell" onclick="gprev('${g.k}','${id||""}','${k||"u"}')">
+    <div class="gvis">${typeof giftSVG==="function"?giftSVG(g.k,48,0):`<span style="font-size:36px">${g.e||"🎁"}</span>`}</div>
+    <div class="mu ell" style="font-size:11px;max-width:100%">${esc(g.n)}</div>
+    <div class="gprice">${STAR(12)}${nitroOff(g.p)<g.p?nitroOff(g.p):g.p}</div>
+  </div>`).join("")}</div>`;
+}
+function collectibleShopHtml(id,k){
+  return `<div class="um-filters">
+      <input id="cf_q" placeholder="Поиск" oninput="filterCollectibles()">
+      <select id="cf_sort" onchange="filterCollectibles()"><option value="price">Цена</option><option value="name">Название</option></select>
+    </div>
+    <div class="gift-tabs" style="margin:0 0 8px">
+      <button class="a" id="cf_tab_shop" onclick="showColTab('shop')">Магазин (100 шт)</button>
+      <button id="cf_tab_mkt" onclick="showColTab('mkt')">Маркет</button>
+    </div>
+    <div id="colShop">${collectibleGridHtml()}</div>
+    <div id="colMkt" style="display:none" class="mu">Загрузка маркета…</div>
+    <button class="sm" style="width:100%;margin-top:8px" onclick="openMyCollectibles()">Мои коллекционные</button>`;
+}
+function collectibleGridHtml(q,sort){
+  let list=COLLECTIBLES.slice();
+  q=(q||"").toLowerCase();
+  if(q)list=list.filter(g=>g.n.toLowerCase().includes(q)||g.k.includes(q));
+  if(sort==="name")list.sort((a,b)=>a.n.localeCompare(b.n));
+  else list.sort((a,b)=>a.p-b.p);
+  return `<div class="ggrid">${list.map(g=>{
+    const serial=1+Math.floor(Math.random()*100); // preview ribbon; real serial on purchase
+    return `<div class="ccell" style="background:${g.bg}" onclick="cprev('${g.k}')">
+      <span class="ribbon">#${serial}</span>
+      <div class="gvis">${typeof giftSVG==="function"?giftSVG(g.k,56,0):`<span style="font-size:40px">${g.e}</span>`}</div>
+      <div class="cname">${esc(g.n)}</div>
+      <div class="gprice">${STAR(12)}${g.p}</div>
+    </div>`;
+  }).join("")}</div>`;
+}
+function filterCollectibles(){
+  const q=($("#cf_q")||{}).value||"";
+  const sort=($("#cf_sort")||{}).value||"price";
+  const box=$("#colShop");if(box)box.innerHTML=collectibleGridHtml(q,sort);
+}
+function showColTab(which){
+  const shop=$("#colShop"),mkt=$("#colMkt"),ts=$("#cf_tab_shop"),tm=$("#cf_tab_mkt");
+  if(!shop||!mkt)return;
+  if(which==="mkt"){
+    shop.style.display="none";mkt.style.display="block";
+    if(ts)ts.classList.remove("a");if(tm)tm.classList.add("a");
+    loadCollectibleMarket();
+  }else{
+    shop.style.display="block";mkt.style.display="none";
+    if(tm)tm.classList.remove("a");if(ts)ts.classList.add("a");
+  }
+}
+function cprev(key){
+  const g=COLLECTIBLES.find(x=>x.k===key);if(!g)return;
+  const tgt=GIFT_TARGET||{};
+  modal(`<div style="text-align:center">
+    <div class="ccell" style="background:${g.bg};max-width:220px;margin:0 auto">
+      <span class="ribbon">#??</span>
+      <div class="gvis">${typeof giftSVG==="function"?giftSVG(g.k,72,0):`<span style="font-size:48px">${g.e}</span>`}</div>
+      <div class="cname">${esc(g.n)}</div>
+    </div>
+    <h3 style="margin:10px 0 4px">${esc(g.n)}</h3>
+    <div class="mu">Лимитированная серия · всего 100 экземпляров</div>
+    <div class="pr c" style="margin:10px 0">${STAR(16)}${g.p}</div>
+    <div class="f"><input id="gm" maxlength="120" placeholder="Поздравление (необязательно)"></div>
+    <label class="rw2" style="justify-content:center;gap:8px;margin:8px 0"><input type="checkbox" id="ganon"> Анонимно</label>
+    <button class="cta" style="width:100%" onclick="buyCollectible('${g.k}',this)">Купить коллекционный</button>
+    <button style="width:100%;margin-top:8px" onclick="gifts('${tgt.id||""}','${tgt.k||"u"}','col')">Назад</button>
+  </div>`);
+}
+async function buyCollectible(key,btn){
+  if(!pcGuardStars())return;
+  const g=COLLECTIBLES.find(x=>x.k===key);if(!g)return;
+  if((ME.stars??0)<g.p){toast("Недостаточно звёзд",1);return wallet()}
+  if(btn)btn.disabled=true;
+  try{
+    // find free serial 1..100
+    let serial=null;
+    try{
+      const{data:taken}=await sb.from("collectible_inventory").select("serial").eq("gift_key",key);
+      const used=new Set((taken||[]).map(x=>x.serial));
+      for(let i=1;i<=100;i++){if(!used.has(i)){serial=i;break}}
+    }catch(e){
+      serial=1+Math.floor(Math.random()*100);
+    }
+    if(!serial)return toast("Тираж этого подарка распродан (100/100)",1);
+    const old=ME.stars||0;
+    const{data:me2,error}=await sb.from("profiles").update({stars:old-g.p}).eq("id",ME.id).eq("stars",old).select().maybeSingle();
+    if(error)throw error;if(!me2)throw{message:"Баланс изменился"};
+    ME=me2;PROF[ME.id]=ME;
+    const tgt=GIFT_TARGET||{};
+    const owner=tgt.id&&tgt.k==="u"?tgt.id:ME.id;
+    try{
+      await sb.from("collectible_inventory").insert({gift_key:key,serial,owner_id:owner,style:0});
+    }catch(e){console.warn(e)}
+    // also store as regular gift record if table exists
+    try{
+      await sb.from("user_gifts").insert({owner_id:owner,from_id:ME.id,gift_key:key,gift_name:g.n+" #"+serial,stars_spent:g.p,level:0,skin:"none",style:0,collectible:true,serial});
+    }catch(e){
+      try{await sb.from("user_gifts").insert({owner_id:owner,from_id:ME.id,gift_key:key,gift_name:g.n+" #"+serial,stars_spent:g.p})}catch(e2){}
+    }
+    if(tgt.id&&tgt.k==="u"&&tgt.id!==ME.id){
+      const anon=$("#ganon")&&$("#ganon").checked;
+      const msg=(($("#gm")||{}).value||"").trim().slice(0,120);
+      const body="🎁 "+g.n+" #"+serial+(msg?"\n"+msg:"")+(anon?"":"\nОт: "+nm(ME));
+      try{await sendDM(tgt.id,body)}catch(e){}
+    }
+    toast(g.n+" #"+serial+" куплен!");
+    rs();modal();
+  }catch(e){toast(em(e),1);if(btn)btn.disabled=false}
+}
+async function loadCollectibleMarket(){
+  const box=$("#colMkt");if(!box)return;
+  try{
+    const{data,error}=await sb.from("collectible_market").select("*").eq("status","active").order("price").limit(50);
+    if(error)throw error;
+    const lots=data||[];
+    if(!lots.length){box.innerHTML='<div class="mu" style="text-align:center;padding:16px">Пока нет лотов на маркете</div>';return}
+    await prof(lots.map(x=>x.seller_id).filter(Boolean));
+    box.innerHTML=`<div class="ggrid">${lots.map(o=>{
+      const g=COLLECTIBLES.find(x=>x.k===o.gift_key)||{n:o.gift_key,bg:"linear-gradient(160deg,#1e293b,#334155)",e:"🎁"};
+      return `<div class="ccell" style="background:${g.bg}" onclick="buyCollectibleLot('${o.id}')">
+        <span class="ribbon">#${o.serial}</span>
+        <div class="gvis">${typeof giftSVG==="function"?giftSVG(o.gift_key,52,0):`<span style="font-size:36px">${g.e||"🎁"}</span>`}</div>
+        <div class="cname">${esc(g.n||o.gift_key)}</div>
+        <div class="mu" style="font-size:10px">${esc(nm(PROF[o.seller_id])||"")}</div>
+        <div class="gprice">${STAR(12)}${o.price}</div>
+      </div>`;
+    }).join("")}</div>`;
+  }catch(e){
+    box.innerHTML='<div class="mu" style="text-align:center">Маркет недоступен. Выполните SQL для collectible_market.<br>'+esc(em(e))+'</div>';
+  }
+}
+async function buyCollectibleLot(lotId){
+  if(!pcGuardStars())return;
+  try{
+    const{data:lot,error}=await sb.from("collectible_market").select("*").eq("id",lotId).eq("status","active").maybeSingle();
+    if(error)throw error;if(!lot)return toast("Лот не найден",1);
+    if(lot.seller_id===ME.id)return toast("Это ваш лот",1);
+    if((ME.stars||0)<lot.price)return toast("Недостаточно звёзд",1);
+    if(!confirm("Купить #"+lot.serial+" за "+lot.price+" ★?"))return;
+    const old=ME.stars||0;
+    const{data:me2,error:e2}=await sb.from("profiles").update({stars:old-lot.price}).eq("id",ME.id).eq("stars",old).select().maybeSingle();
+    if(e2)throw e2;if(!me2)throw{message:"Баланс изменился"};
+    ME=me2;
+    const{data:sel}=await sb.from("profiles").select("stars").eq("id",lot.seller_id).maybeSingle();
+    if(sel)await sb.from("profiles").update({stars:(sel.stars||0)+lot.price}).eq("id",lot.seller_id);
+    if(lot.inventory_id)await sb.from("collectible_inventory").update({owner_id:ME.id}).eq("id",lot.inventory_id);
+    await sb.from("collectible_market").update({status:"sold"}).eq("id",lotId);
+    toast("Коллекционный #"+lot.serial+" куплен!");
+    rs();loadCollectibleMarket();
+  }catch(e){toast(em(e),1)}
+}
+async function openMyCollectibles(){
+  try{
+    let rows=[];
+    try{
+      const{data,error}=await sb.from("collectible_inventory").select("*").eq("owner_id",ME.id).order("gift_key");
+      if(error)throw error;
+      rows=data||[];
+    }catch(e){console.warn(e)}
+    // merge collectible rows from user_gifts if inventory empty / incomplete
+    try{
+      const{data:ug}=await sb.from("user_gifts").select("*").eq("owner_id",ME.id);
+      (ug||[]).forEach(g=>{
+        const isCol=g.collectible||g.serial||(COLLECTIBLES.some(c=>c.k===g.gift_key));
+        if(!isCol)return;
+        const serial=Number(g.serial)||null;
+        if(!serial)return;
+        if(rows.some(r=>r.gift_key===g.gift_key&&Number(r.serial)===serial))return;
+        rows.push({id:null,gift_key:g.gift_key,serial,owner_id:ME.id,style:g.style||0,_fromGift:g.id});
+      });
+    }catch(e){}
+    modal(`<h3 class="mt">Мои коллекционные</h3>
+      ${rows.length?`<div class="ggrid">${rows.map(r=>{
+        const g=COLLECTIBLES.find(x=>x.k===r.gift_key)||{n:r.gift_key,bg:"#1e293b",e:"🎁"};
+        const inv=r.id?`'${r.id}'`:"null";
+        return `<div class="ccell" style="background:${g.bg}">
+          <span class="ribbon">#${r.serial}</span>
+          <div class="gvis">${typeof giftSVG==="function"?giftSVG(r.gift_key,48,0):g.e}</div>
+          <div class="cname">${esc(g.n)}</div>
+          <button type="button" class="sm" style="margin-top:4px;position:relative;z-index:6;pointer-events:auto" data-inv="${r.id||""}" data-key="${r.gift_key}" data-serial="${r.serial}" data-style="${r.style||0}" onclick="event.preventDefault();event.stopPropagation();openListCollectibleModal(this)">Продать</button>
+        </div>`;
+      }).join("")}</div>`:'<div class="mu">Пока нет коллекционных подарков</div>'}
+      <button style="width:100%;margin-top:10px" onclick="modal()">Закрыть</button>`);
+  }catch(e){
+    const msg=(e&&e.message)||em(e);
+    toast("Инвентарь: "+msg,1);
+  }
+}
+
+function openListCollectibleModal(btn){
+  try{toast("Публикация лота...")}catch(e){}
+  const el=btn&&btn.closest?btn:null;
+  const inv=(btn&&btn.getAttribute&&btn.getAttribute("data-inv"))||"";
+  const key=(btn&&btn.getAttribute&&btn.getAttribute("data-key"))||"";
+  const serial=(btn&&btn.getAttribute&&btn.getAttribute("data-serial"))||"1";
+  const style=(btn&&btn.getAttribute&&btn.getAttribute("data-style"))||"0";
+  if(!key){toast("Нет gift_key",1);return}
+  modal(`<h3 class="mt">Выставить на маркет</h3>
+    <div class="mu" style="margin-bottom:8px">@ коллекционный · #${esc(String(serial))} · ${esc(key)}</div>
+    <div class="f"><input id="cm_price_input" type="number" min="1" step="1" inputmode="numeric" placeholder="Цена в ★" value="500"></div>
+    <button type="button" id="cm_publish_btn" class="cta" style="width:100%;position:relative;z-index:20" onclick="submitCollectibleListing()">Выставить</button>
+    <button type="button" style="width:100%;margin-top:8px" onclick="modal()">Отмена</button>`);
+  window._cmLot={invId:inv||null,key:String(key),serial:Number(serial)||1,style:Number(style)||0};
+  setTimeout(()=>{const i=document.getElementById("cm_price_input");if(i){i.focus();i.select()}},50);
+}
+async function submitCollectibleListing(){
+  try{toast("Публикация лота...")}catch(e){}
+  const lot=window._cmLot||{};
+  const input=document.getElementById("cm_price_input");
+  const price=Number(input&&input.value);
+  if(!(price>0)||!isFinite(price)){
+    toast("Укажите цену больше 0",1);
+    return;
+  }
+  const btn=document.getElementById("cm_publish_btn");
+  if(btn)btn.disabled=true;
+  await listCollectibleSale(lot.invId,lot.key,lot.serial,lot.style,price);
+  if(btn)btn.disabled=false;
+}
+async function listCollectibleSale(invId,key,serial,style,priceArg){
+  try{toast("Публикация лота...")}catch(e){}
+  try{
+    if(!ME||!ME.id){toast("Нужна авторизация",1);return}
+    key=String(key||"").trim();
+    serial=Number(serial)||1;
+    if(!key){toast("Не указан gift_key",1);return}
+    let price=priceArg;
+    if(price==null||price===undefined||price===""){
+      const input=document.getElementById("cm_price_input");
+      price=Number(input&&input.value);
+    }
+    price=Number(price);
+    if(!(price>0)||!isFinite(price)){toast("Укажите цену больше 0",1);return}
+
+    // Simple reliable insert first (minimal fields)
+    const baseLot={
+      gift_key:key,
+      serial:serial,
+      seller_id:ME.id,
+      price:Math.floor(price),
+      status:"active"
+    };
+
+    // Best-effort inventory link
+    let inventoryId=invId&&String(invId)!=="null"&&String(invId)!=="undefined"&&String(invId)!==""?invId:null;
+    try{
+      if(!inventoryId){
+        const{data:exist}=await sb.from("collectible_inventory").select("id,owner_id").eq("gift_key",key).eq("serial",serial).maybeSingle();
+        if(exist&&exist.id){
+          inventoryId=exist.id;
+          if(exist.owner_id&&exist.owner_id!==ME.id){
+            toast("Этот экземпляр принадлежит другому пользователю",1);
+            return;
+          }
+        }else{
+          const{data:created,error:eInv}=await sb.from("collectible_inventory")
+            .insert({gift_key:key,serial:serial,owner_id:ME.id,style:style||0})
+            .select("id").maybeSingle();
+          if(eInv){console.warn(eInv)}
+          if(created&&created.id)inventoryId=created.id;
+        }
+      }
+      if(inventoryId)baseLot.inventory_id=inventoryId;
+    }catch(e){console.warn("inventory ensure",e)}
+
+    const{data,error}=await sb.from("collectible_market").insert(baseLot).select().maybeSingle();
+    if(error){
+      const msg=error.message||error.error_description||error.details||"Ошибка collectible_market";
+      try{toast(msg,1)}catch(x){}
+      try{alert(msg)}catch(x){}
+      return;
+    }
+    toast("Подарок выставлен на маркет!");
+    try{await openMyCollectibles()}catch(e){}
+    try{if($("#colMkt")&&$("#colMkt").style.display!=="none")await loadCollectibleMarket()}catch(e){}
+  }catch(e){
+    const msg=(e&&(e.message||e.error_description))||String(e);
+    try{toast(msg,1)}catch(x){}
+    try{alert(msg)}catch(x){}
+    console.warn("listCollectibleSale",e);
+  }
+}
+window.openListCollectibleModal=openListCollectibleModal;
+window.submitCollectibleListing=submitCollectibleListing;
+window.listCollectibleSale=listCollectibleSale;
 
 function gprev(key,id,k){
   const g=gdef(key);if(!g)return;
